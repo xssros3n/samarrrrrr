@@ -4,10 +4,10 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-// Real contact info — kept in sync with what's already in `SiteFooter`.
-// If any of these change, update them in both places.
-const EMAIL = "abdelruhamanelfekky@gmail.com";
-const WHATSAPP_URL = "https://wa.me/201080620024";
+// Samar Rathore's contact info
+const EMAIL = "samarrathore174@gmail.com";
+const WHATSAPP_URL = "https://wa.me/917877175616?text=Hi%20Samar!%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20video%20editing%20project%20with%20you.";
+const INSTAGRAM_URL = "https://www.instagram.com/samar_x__01/";
 
 const ArrowUpRight = () => (
   <svg
@@ -96,7 +96,7 @@ const Contact = () => {
   return (
     <section id="contact-section" ref={sectionRef}>
       <div id="ct-eyebrow" ref={eyebrowRef}>
-        {splitChars("have a project in mind?")}
+        {splitChars("have a video project?")}
       </div>
 
       <h2 id="ct-headline" ref={headlineRef}>
@@ -124,6 +124,16 @@ const Contact = () => {
           rel="noreferrer"
         >
           <span>WHATSAPP</span>
+          <ArrowUpRight />
+        </a>
+        <a
+          id="ct-btn-secondary"
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noreferrer"
+          style={{ marginLeft: 0 }}
+        >
+          <span>INSTAGRAM</span>
           <ArrowUpRight />
         </a>
       </div>

@@ -3,8 +3,8 @@ import React, { useEffect, useRef, useState } from "react";
 
 // Real contact info — kept in sync with `Contact`, `SiteFooter`, and
 // `LetsTalk`. Update all four if these ever change.
-const EMAIL = "abdelruhamanelfekky@gmail.com";
-const WHATSAPP_URL = "https://wa.me/201080620024";
+const EMAIL = "samarrathore174@gmail.com";
+const WHATSAPP_URL = "https://wa.me/917877175616?text=Hi%20Samar!%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20video%20editing%20project%20with%20you.";
 
 // Smoothly scrolls to a section by id. Uses the active Lenis instance
 // (exposed by SmoothScroll on `window.__lenis`) when available, so the
@@ -85,7 +85,7 @@ const Menu = ({ open, onOutsideClick, onClose }) => {
   const navItems = [
     { label: "HOME", target: "top" },
     { label: "ABOUT", target: "about" },
-    { label: "WORK", target: "projects-section" },
+    { label: "PORTFOLIO", target: "projects-section" },
     { label: "CONTACT", target: "contact-section" },
   ];
 

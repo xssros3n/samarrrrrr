@@ -28,7 +28,7 @@ export default function Home() {
 
     console.clear();
     console.log(
-      "%cCREATED BY MTARIF.COM",
+      "%cSAMAR RATHORE — Video Editor",
       "background: #D9E6FF; color: #0f172a; font-size: 16px; font-weight: 800; padding: 10px 16px; border-radius: 10px; letter-spacing: 2px;"
     );
   }, []);
@@ -82,7 +82,7 @@ export default function Home() {
         {/* </div> */}
         <div
           id="about"
-          className="h-auto md:h-[140vh] relative mt-16 md:mt-[10rem] flex flex-col md:block pb-16 md:pb-0 gap-8 md:gap-0"
+          className="h-auto md:h-[140vh] relative mt-8 md:mt-[10rem] flex flex-col md:block pb-10 md:pb-0 gap-4 md:gap-0"
           ref={ref}
         >
           <Skiggle />

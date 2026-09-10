@@ -2,40 +2,40 @@ import React from 'react'
 
 const SERVICES = [
   {
-    title: 'Websites and App Development',
+    title: 'Reels & Short-Form Editing',
     body:
-      'From idea to launch, full cycle development including frontend, backend, and deployment.',
+      'Eye-catching Instagram Reels, YouTube Shorts, and scroll-stopping short-form content that drives engagement and grows your audience.',
   },
   {
-    title: 'AI Automation Systems',
+    title: 'YouTube Video Editing',
     body:
-      'Designing and integrating AI Automation to optimize workflows, reduce manual effort, and enhance system intelligence.',
+      'Full-length YouTube videos, vlogs, podcasts, and tutorials with professional polish, seamless pacing, and viewer retention techniques.',
   },
   {
-    title: 'UI/UX Design',
+    title: 'Cinematic Editing & Color Grading',
     body:
-      'Minimal, clean, and user-focused interfaces aligned with modern standards.',
+      'Film-grade color correction, cinematic transitions, and visual storytelling that elevates raw footage into art.',
   },
   {
-    title: 'Brand Identity',
+    title: 'Motion Graphics & Promotional Videos',
     body:
-      'Creating complete visual identities that define and elevate digital products.',
+      'Dynamic animated intros, brand promos, lower thirds, and visual effects that make your content stand out.',
   },
 ]
 
 const SubHeader = () => {
   return (
-    <div className='relative md:absolute md:top-1/5 left-0 md:left-1/2 w-full md:-translate-x-1/2 md:mt-40 z-10 flex flex-col md:items-start items-center px-5 md:px-0'>
-      <div className='w-full md:w-1/2 text-base md:text-2xl flex flex-col gap-3 md:gap-4 leading-relaxed md:leading-snug text-center md:text-left'>
+    <div className='relative md:absolute md:top-1/5 md:right-0 md:left-auto w-full md:mt-40 z-10 flex flex-col items-center md:items-end px-5 md:pr-10'>
+      <div className='w-full md:w-[45vw] text-sm sm:text-base md:text-2xl flex flex-col gap-2 md:gap-4 leading-relaxed md:leading-snug text-center md:text-left'>
         <p>
-          Abdelrahman Elfekky is an AI Engineer and Data Analyst building real-world digital systems across web, mobile, and AI.
+          Samar Rathore is a professional video editor from Jaipur, Rajasthan, crafting scroll-stopping reels, cinematic edits, and high-impact content for creators and brands across India.
         </p>
         <p>
-          He integrates AI Automation into every product, engineering complete ecosystems instead of standalone tools.
+          Recognized among the Top 50 Video Editors in Rajasthan, he transforms raw footage into compelling visual stories that captivate audiences and drive real results.
         </p>
       </div>
 
-      <div className='about-inline-services w-full md:w-1/2 mt-8 md:mt-12 h-auto md:h-[36vh]'>
+      <div className='about-inline-services w-full md:w-[45vw] mt-6 md:mt-12 h-auto md:h-[36vh]'>
         <div className='about-inline-services__head'>
           <span className='about-inline-services__label'>SERVICES</span>
         </div>

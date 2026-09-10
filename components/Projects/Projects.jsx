@@ -4,64 +4,66 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const PROJECTS = [
+const PORTFOLIO = [
   {
-    name: "Population Analysis",
-    href: "https://github.com/AbdelruhmanAshraf/Population-Analysis",
-    kind: "GitHub",
+    name: "Cinematic Reel Edit",
+    href: "https://www.instagram.com/reel/DYu-_eiTuB8/",
+    kind: "Instagram",
   },
   {
-    name: "Titanic EDA",
-    href: "https://github.com/AbdelruhmanAshraf/Titanic-EDA",
-    kind: "GitHub",
+    name: "Short-Form Content Edit",
+    href: "https://www.instagram.com/reel/DZVcgYnzpqg/",
+    kind: "Instagram",
   },
   {
-    name: "Bank Decision Tree",
-    href: "https://github.com/AbdelruhmanAshraf/bank_decision_tree",
-    kind: "GitHub",
+    name: "Creative Visual Story",
+    href: "https://www.instagram.com/reel/DZIsJ3_z4IL/",
+    kind: "Instagram",
   },
   {
-    name: "Screen Time Analysis",
-    href: "https://github.com/AbdelruhmanAshraf/screen-time-analysis",
-    kind: "GitHub",
+    name: "Brand Promo Edit",
+    href: "https://www.instagram.com/reel/DUseR3bCdI9/",
+    kind: "Instagram",
   },
   {
-    name: "Weather Forecasting Using Python",
-    href: "https://github.com/AbdelruhmanAshraf/weather-forecasting-using-python",
-    kind: "GitHub",
-  },
-  {
-    name: "Flower Recognition",
-    href: "https://github.com/AbdelruhmanAshraf/Flower-Recognition",
-    kind: "GitHub",
-  },
-  {
-    name: "Elgana Platform",
-    href: "https://elgana.fit/",
-    kind: "Live",
+    name: "Engaging Reels Edit",
+    href: "https://www.instagram.com/reel/DUphtHOjsrO/",
+    kind: "Instagram",
   },
 ];
 
-const VENTURES = [
+const WHY_CHOOSE = [
   {
-    name: "Rokn Podcast",
-    role: "Founder",
+    name: "Cinematic Quality Edits",
+    role: null,
     href: null,
-    kind: "Maintenance",
-  },
-  {
-    name: "Dietin",
-    role: "CTO & AI Backend Developer",
-    href: "https://dietin.pro",
-    kind: "Live",
-  },
-  {
-    name: "Wagha INC",
-    role: "Co-Founder",
-    href: null,
-    kind: "Active",
+    kind: "Quality",
     note:
-      "Digital solutions for businesses, from concept to execution, including branding, development, and AI powered systems.",
+      "Every video is crafted with film-grade color grading, seamless transitions, and professional polish that makes your content stand out.",
+  },
+  {
+    name: "Quick Turnaround Time",
+    role: null,
+    href: null,
+    kind: "Speed",
+    note:
+      "Fast delivery without compromising quality. Your content goes live when it matters most, keeping your audience engaged consistently.",
+  },
+  {
+    name: "Creative Storytelling",
+    role: null,
+    href: null,
+    kind: "Creative",
+    note:
+      "Not just cuts and transitions — every edit tells a compelling visual story that hooks viewers from the first second to the last.",
+  },
+  {
+    name: "Client-First Approach",
+    role: null,
+    href: null,
+    kind: "Trust",
+    note:
+      "Your vision drives the edit. Unlimited revisions, clear communication, and a collaborative process until you're 100% satisfied.",
   },
 ];
 
@@ -152,23 +154,23 @@ const Projects = () => {
   return (
     <section id="projects-section" ref={sectionRef}>
       <div className="pj-head">
-        <span className="pj-label">PROJECTS</span>
-        <h2 className="pj-title">selected work</h2>
+        <span className="pj-label">PORTFOLIO</span>
+        <h2 className="pj-title">my work</h2>
       </div>
 
       <ul className="pj-list">
-        {PROJECTS.map((p, i) => (
+        {PORTFOLIO.map((p, i) => (
           <Row key={p.name} item={p} index={i} />
         ))}
       </ul>
 
       <div id="ventures" className="pj-head pj-head--secondary">
-        <span className="pj-label">VENTURES</span>
-        <h2 className="pj-title">business &amp; ventures</h2>
+        <span className="pj-label">WHY HIRE ME</span>
+        <h2 className="pj-title">why choose me</h2>
       </div>
 
       <ul className="pj-list">
-        {VENTURES.map((v, i) => (
+        {WHY_CHOOSE.map((v, i) => (
           <Row key={v.name} item={v} index={i} />
         ))}
       </ul>

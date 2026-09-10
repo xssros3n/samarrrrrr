@@ -240,14 +240,14 @@ const HeroSection = () => {
         {/* Heading text (deepest, moves least) */}
         <div className="hero-layer" data-depth="0.10" style={{ zIndex: 5 }}>
           <div id="hero-heading" ref={headingRef}>
-            <SplitChars text="ELFEKKY" />
+            <SplitChars text="SAMAR" />
           </div>
         </div>
 
         {/* Portrait image (foreground, moves more) */}
         <div className="hero-layer" data-depth="0.50" style={{ zIndex: 10 }}>
           <div id="hero-img" ref={imgRef}>
-            <img src="/Portfolio_Img-4.png" alt="" draggable="false" />
+            <img src="/samarrr.png" alt="" draggable="false" />
           </div>
         </div>
 

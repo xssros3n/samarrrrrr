@@ -10,8 +10,8 @@ import Link from "next/link";
 import MusicButton from "./MusicButton";
 
 // Shared contact targets — same as Menu/Contact/SiteFooter.
-const EMAIL = "abdelruhamanelfekky@gmail.com";
-const WHATSAPP_URL = "https://wa.me/201080620024";
+const EMAIL = "samarrathore174@gmail.com";
+const WHATSAPP_URL = "https://wa.me/917877175616?text=Hi%20Samar!%20I%20saw%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20video%20editing%20project%20with%20you.";
 
 // Smooth-scroll to an in-page section. Uses the global Lenis instance
 // exposed by SmoothScroll (window.__lenis) so mobile nav clicks feel
@@ -36,7 +36,7 @@ const scrollToSection = (id) => {
 const MOBILE_NAV_ITEMS = [
   { label: "HOME", target: "top" },
   { label: "ABOUT", target: "about" },
-  { label: "WORK", target: "projects-section" },
+  { label: "PORTFOLIO", target: "projects-section" },
   { label: "CONTACT", target: "contact-section" },
 ];
 
@@ -90,7 +90,7 @@ function Navbar() {
             className="tracking-wider font-semibold text-2xl cursor-pointer text-fg"
             style={{ letterSpacing: "-0.03em" }}
           >
-            ELFEKKY
+            SAMAR
           </Link>
           <button
             type="button"

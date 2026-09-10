@@ -59,7 +59,8 @@
   user-drag: none;
 }
 
-html, body {
+html,
+body {
   overscroll-behavior: none;
   overflow-x: hidden;
   width: 100%;
@@ -81,7 +82,9 @@ html, body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-img, svg, video {
+img,
+svg,
+video {
   pointer-events: none;
   max-width: 100%;
 }
@@ -95,37 +98,41 @@ html {
   scrollbar-width: none;
 }
 
-.nav_btn_lg{
+.nav_btn_lg {
   @apply rounded-full px-5 h-10 font-[600] text-sm mx-2 font-AeonikMedium
 }
-.nav_btn_dark{
+
+.nav_btn_dark {
   background-color: var(--color-btn-dark-bg);
   color: var(--color-btn-dark-text);
 }
-.nav_btn_light{
+
+.nav_btn_light {
   color: var(--color-btn-light-text);
   background-color: var(--color-btn-light-bg);
 }
 
-.nav_btn_sm{
+.nav_btn_sm {
   @apply rounded-full w-10 h-10 mx-2;
   background-color: var(--color-btn-sm-bg);
   color: var(--color-btn-light-text);
 }
 
-@font-face{
+@font-face {
   font-family: "Aeonik";
   src: url('/fonts/Aeonik/Aeonik-Regular.otf') format('opentype');
 }
-@font-face{
+
+@font-face {
   font-family: "AeonikBold";
   src: url('/fonts/Aeonik/Aeonik-Bold.otf') format('opentype');
 }
-@font-face{
+
+@font-face {
   font-family: "AeonikMedium";
   src: url('/fonts/Aeonik/Aeonik-Medium.otf') format('opentype');
 }
- 
+
 .container {
   margin: 0 auto;
   width: 250px;
@@ -160,22 +167,27 @@ html {
   transform: rotateX(0deg) translateZ(250px);
   background: #ed1c24;
 }
+
 .b {
   transform: rotateX(60deg) translateZ(250px);
   background: #0072bc;
 }
+
 .c {
   transform: rotateX(120deg) translateZ(250px);
   background: #39b54a;
 }
+
 .d {
   transform: rotateX(180deg) translateZ(250px);
   background: #f26522;
 }
+
 .e {
   transform: rotateX(240deg) translateZ(250px);
   background: #630460;
-} 
+}
+
 .f {
   transform: rotateX(300deg) translateZ(250px);
   background: #8c6239;
@@ -256,18 +268,20 @@ html {
 
 #hero-img {
   position: absolute;
-  top: 50%;
-  left: calc(50% - 40px);
-  transform: translate(-50%, -50%);
-  width: 88vh;
-  height: 110vh;
+  bottom: 0;
+  left: 50%;
+  /* The person is on the right side of the PNG, so we shift it further left to center them */
+  transform: translateX(-62%);
+  height: 85vh;
   z-index: 10;
 }
 
 #hero-img img {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
+  max-width: none;
+  object-fit: contain;
+  object-position: bottom;
 }
 
 #hero-stroke-1 {
@@ -345,7 +359,7 @@ html {
   top: 45%;
   left: 50%;
   transform: translate(-50%, -50%);
-  font-size: 22vw;
+  font-size: clamp(8rem, 28vw, 30rem);
   font-family: var(--font-inter), 'Inter', sans-serif;
   z-index: 5;
   font-weight: 600;
@@ -353,6 +367,10 @@ html {
   text-transform: uppercase;
   pointer-events: none;
   white-space: nowrap;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
   line-height: 0.9;
 }
 
@@ -1090,9 +1108,24 @@ html {
 
 /* ── MOBILE / TABLET ── */
 @media (max-width: 1024px) {
+
+  #hero-heading {
+    font-size: 25vw;
+    white-space: nowrap;
+    display: block;
+    width: auto;
+  }
+
   /* Contact — slightly larger eyebrow / button text on tablet */
-  #ct-eyebrow { font-size: 1.4vw; letter-spacing: 0.2em; }
-  #ct-email { font-size: 2vw; }
+  #ct-eyebrow {
+    font-size: 1.4vw;
+    letter-spacing: 0.2em;
+  }
+
+  #ct-email {
+    font-size: 2vw;
+  }
+
   #ct-btn,
   #ct-btn-secondary {
     height: 6vh;
@@ -1102,15 +1135,39 @@ html {
   }
 
   /* Footer — tablet font scaling */
-  .f-logo { font-size: 7vw; }
-  .f-desc { font-size: 1.5vw; }
-  .f-col h3 { font-size: 1.5vw; }
-  .f-col a { font-size: 1.4vw; }
-  .footer-bottom { font-size: 1.2vw; }
-  .f-socials a { width: 4vw; height: 4vw; }
+  .f-logo {
+    font-size: 7vw;
+  }
+
+  .f-desc {
+    font-size: 1.5vw;
+  }
+
+  .f-col h3 {
+    font-size: 1.5vw;
+  }
+
+  .f-col a {
+    font-size: 1.4vw;
+  }
+
+  .footer-bottom {
+    font-size: 1.2vw;
+  }
+
+  .f-socials a {
+    width: 4vw;
+    height: 4vw;
+  }
 }
 
 @media (max-width: 768px) {
+
+  #hero-heading {
+    font-size: 30vw;
+    top: 42%;
+  }
+
   /* Loader — tablet size */
   #loader-counter {
     font-size: 13vw;
@@ -1130,43 +1187,41 @@ html {
 
   #hero-img {
     position: absolute;
-    top: 54%;
+    bottom: 0;
     left: 50%;
-    transform: translate(-50%, -50%);
-    width: min(76vw, 28rem);
-    max-width: 76vw;
-    height: min(58vh, 36rem);
-    max-height: 58vh;
+    transform: translateX(-50%);
+    width: 80vw;
+    max-width: 22rem;
+    height: auto;
+    max-height: 70vh;
     z-index: 10;
   }
 
   #hero-img img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: bottom;
   }
 
   #hero-heading {
-    top: 50%;
+    top: 38%;
     left: 50%;
     transform: translate(-50%, -50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
-    width: 90%;
-    font-size: clamp(3.5rem, 15vw, 6.5rem);
-    letter-spacing: 0.01em;
-    line-height: 0.92;
-    white-space: normal;
+    font-size: 22vw;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+    white-space: nowrap;
+    display: block;
     text-align: center;
+    width: auto;
   }
 
   #hero-stroke-1 {
-    top: 68%;
-    left: 3%;
-    width: 30vw;
-    height: 18vh;
+    top: 82%;
+    left: -2%;
+    width: 35vw;
+    height: auto;
   }
 
   #hero-stroke-1 img {
@@ -1382,6 +1437,21 @@ html {
    Touch targets stay ≥44px, long words break cleanly, and elements
    never exceed the viewport width. */
 @media (max-width: 480px) {
+
+  #hero-heading {
+    font-size: 20vw;
+    top: 35%;
+    white-space: nowrap;
+    display: block;
+    width: auto;
+  }
+
+  #hero-img {
+    width: 85vw;
+    max-width: 20rem;
+    max-height: 60vh;
+  }
+
   /* Projects — make long names wrap and keep the arrow from being
      squished against the edge. Give each row a minimum touch height. */
   #projects-section {
@@ -1523,4 +1593,3 @@ html {
     transform: none;
   }
 }
-
